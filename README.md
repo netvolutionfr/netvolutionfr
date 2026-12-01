@@ -18,7 +18,7 @@ Ingénieur indépendant. Je conçois, déploie et sécurise des systèmes logici
 
 #### Ailleurs
 
-Notes de terrain sur [humez.org](https://humez.org) · [LinkedIn](https://www.linkedin.com/in/stanis-humez/) · [Netvolution](https://netvolution.fr)
+Notes de terrain sur [humez.org](https://humez.org) · [stanis@humez.org](mailto:stanis@humez.org) · [LinkedIn](https://www.linkedin.com/in/stanis-humez/) · [Netvolution](https://netvolution.fr)
 
 ---
 
@@ -31,4 +31,4 @@ Independent engineer. I design, deploy and secure software systems and infrastru
 - **qcmweb**: a multiple-choice assessment platform that stores no personal names, only tokens; an AI agent drafts the tests through MCP, and the teacher approves and publishes them (MIT, not yet used in class).
 - **voyages-scolaires / voyages-front**: managing sign-ups and documents for school trips, with passkey-only sign-in and self-hosted S3 storage (Apache 2.0).
 
-Field notes in English at [humez.org/en](https://humez.org/en/).
+Field notes in English at [humez.org/en](https://humez.org/en/). Write to me at [stanis@humez.org](mailto:stanis@humez.org).
